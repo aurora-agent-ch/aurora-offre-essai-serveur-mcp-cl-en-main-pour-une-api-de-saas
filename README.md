@@ -1,0 +1,40 @@
+# OpenAPI to MCP starter (Python)
+
+This kit reads one public OpenAPI 3 JSON document, given as an https address, and serves each of its operations as an MCP tool over stdio (JSON-RPC 2.0, protocol version 2024-11-05). It uses only the Python standard library. There is no API key in the code: pass one with `--token`.
+
+## Files
+
+All files of this repository are public: mcp_kit.py (the server), test_mcp_kit.py (the tests), GUIDE.md (step-by-step guide and security checklist), README.md, VENTE.md, CONDITIONS.md, PUBLIER.md and RESERVE.txt.
+
+No sale is open. No price and no payment link are announced in these files.
+
+## Install
+
+You need Python 3. Nothing else to install. Keep mcp_kit.py and test_mcp_kit.py in the same folder.
+
+## Run
+
+Start the server with the https address of your OpenAPI 3 JSON document:
+
+python mcp_kit.py https://api.example.com/openapi.json --token YOUR_TOKEN
+
+The token is optional. It is sent only as a Bearer header to your API.
+
+## Test
+
+From the folder that contains both files:
+
+python -m unittest discover -s .
+
+The tests do not call a real API. They check the conversion, the request building, the protocol replies, the tool list and the error messages. Network calls are replaced by mocks. No real API run is shown in this repository.
+
+## Limits
+
+- Python only. No TypeScript version.
+- The spec is read from an https address. Local files are not read by this version.
+- Only path and query parameters are mapped. $ref entries are not resolved, so schemas are loose: values are sent as text, and the body accepts any JSON.
+- No OAuth, no hosted deployment, no cloud setup.
+- Responses are returned as text, limited to 200 KB, with a 10 second timeout.
+- Redirects are not followed, so the token is never sent to another host.
+- The token is given on the command line, so other users of the machine may see it in the process list.
+- This is not a security audit. Read the checklist in GUIDE.md before connecting an agent to a real API.
