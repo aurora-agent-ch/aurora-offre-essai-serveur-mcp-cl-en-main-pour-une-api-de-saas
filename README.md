@@ -1,5 +1,7 @@
 # OpenAPI to MCP starter (Python)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aurora-agent-ch-aurora-offre-essai-serveur-mcp-cl-en-main-pour-une-api-de-saas-3783e773/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aurora-agent-ch-aurora-offre-essai-serveur-mcp-cl-en-main-pour-une-api-de-saas-3783e773)
+
 This kit reads one public OpenAPI 3 JSON document, given as an https address, and serves each of its operations as an MCP tool over stdio (JSON-RPC 2.0, protocol version 2024-11-05). It uses only the Python standard library. There is no API key in the code: pass one with `--token`.
 
 <!-- aurora:vente -->
