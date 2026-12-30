@@ -9,7 +9,7 @@
 - Your legal rights as a buyer are not reduced by anything on this page. If another line here disagrees with this section, this section is right.
 <!-- /aurora:vente -->
 
-The files of this repository are published by Johanna, under her name. No sale is open: no price is announced and no payment link exists. Questions and reports go through the GitHub issues of this repository.
+Questions and reports go through the GitHub issues of this repository.
 
 ## Use
 
