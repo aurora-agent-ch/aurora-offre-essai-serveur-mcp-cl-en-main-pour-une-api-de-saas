@@ -9,8 +9,6 @@
 - Your legal rights as a buyer are not reduced by anything on this page. If another line here disagrees with this section, this section is right.
 <!-- /aurora:vente -->
 
-No sale is open. No price is announced and no payment link exists. The files of this repository are public and free to read.
-
 ## The promise
 
 A small Python server that takes one public OpenAPI 3 JSON document and exposes each operation as an MCP tool over stdio. It is a starting point you can adapt, instead of building the MCP layer from scratch.
@@ -24,7 +22,7 @@ Developers and SaaS or API publishers who want AI agents to use their API and ne
 - mcp_kit.py: the server (one file, Python standard library only).
 - test_mcp_kit.py: the tests, which need mcp_kit.py in the same folder.
 - GUIDE.md: step-by-step setup, how to connect an MCP client, and a security checklist.
-- README.md, VENTE.md, CONDITIONS.md, PUBLIER.md and RESERVE.txt.
+- README.md, VENTE.md and CONDITIONS.md.
 
 ## Frequently asked questions
 
