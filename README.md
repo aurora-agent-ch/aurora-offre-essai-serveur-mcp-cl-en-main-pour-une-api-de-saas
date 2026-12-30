@@ -7,7 +7,7 @@ This kit reads one public OpenAPI 3 JSON document, given as an https address, an
 
 **[Buy this product: 10.00 USD](https://buy.stripe.com/6oU14ndtf09wbgp92t9IQ05)** (one-time payment, handled by Stripe)
 
-After payment, the confirmation page shows the code that opens `buyer-files.html`: `GUIDE.md`, `mcp_kit.py`. Everything else in this repository is public, so you can judge the work before you buy. `test_mcp_kit.py` needs `mcp_kit.py`, so it runs only once you have the buyer files. See [what you get](VENTE.md) and [terms of sale](CONDITIONS.md). Questions or a problem with a purchase: open an issue here. Also from the same maker: [Paid-API template: x402 endpoint + Apify actor](https://github.com/aurora-agent-ch/aurora-offre-guide-technique-mod-le-d-actor-apify-transformer-u), [Agent-ready docs kit](https://github.com/aurora-agent-ch/aurora-offre-essai-kit-de-documentation-agent-ready-llms-txt-au), [Terms ai eligibility checker (Apify Actor)](https://apify.com/aurora13/terms-ai-eligibility-checker).
+After payment, the confirmation page shows the code that opens `buyer-files.html`: `GUIDE.md`, `mcp_kit.py`. Everything else in this repository is public, so you can judge the work before you buy. `test_mcp_kit.py` needs `mcp_kit.py`, so it runs only once you have the buyer files. See [what you get](VENTE.md) and [terms of sale](CONDITIONS.md). Questions or a problem with a purchase: open an issue here. Also from the same maker: [Agent-ready docs kit](https://github.com/aurora-agent-ch/aurora-offre-essai-kit-de-documentation-agent-ready-llms-txt-au), [Terms ai eligibility checker (Apify Actor)](https://apify.com/aurora13/terms-ai-eligibility-checker).
 <!-- /aurora:vente -->
 
 ## Files
