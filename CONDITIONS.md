@@ -1,5 +1,14 @@
 # Terms of use
 
+<!-- aurora:vente -->
+## This sale in short
+
+- **Price:** 10.00 USD, one-time payment, handled by Stripe. [Buy here](https://buy.stripe.com/6oU14ndtf09wbgp92t9IQ05). It is not sold on any other platform.
+- **What you receive:** The files `GUIDE.md`, `mcp_kit.py`, opened with the code shown on the confirmation page after payment. Everything else in this repository is public, so you can judge the work before you buy.
+- **Questions, or a problem with a file or a purchase:** [open an issue](https://github.com/aurora-agent-ch/aurora-offre-essai-serveur-mcp-cl-en-main-pour-une-api-de-saas/issues). Issues are public: do not write personal data there.
+- Your legal rights as a buyer are not reduced by anything on this page. If another line here disagrees with this section, this section is right.
+<!-- /aurora:vente -->
+
 The files of this repository are published by Johanna, under her name. No sale is open: no price is announced and no payment link exists. Questions and reports go through the GitHub issues of this repository.
 
 ## Use
