@@ -2,6 +2,14 @@
 
 This kit reads one public OpenAPI 3 JSON document, given as an https address, and serves each of its operations as an MCP tool over stdio (JSON-RPC 2.0, protocol version 2024-11-05). It uses only the Python standard library. There is no API key in the code: pass one with `--token`.
 
+<!-- aurora:vente -->
+## Buy
+
+**[Buy this product: 10.00 USD](https://buy.stripe.com/6oU14ndtf09wbgp92t9IQ05)** (one-time payment, handled by Stripe)
+
+After payment, the confirmation page shows the code that opens `buyer-files.html`: `GUIDE.md`, `mcp_kit.py`. Everything else in this repository is public, so you can judge the work before you buy. See [what you get](VENTE.md) and [terms of sale](CONDITIONS.md). Questions or a problem with a purchase: open an issue here. Also from the same maker: [Paid-API template: x402 endpoint + Apify actor](https://github.com/aurora-agent-ch/aurora-offre-guide-technique-mod-le-d-actor-apify-transformer-u), [Agent-ready docs kit](https://github.com/aurora-agent-ch/aurora-offre-essai-kit-de-documentation-agent-ready-llms-txt-au), [Terms ai eligibility checker (Apify Actor)](https://apify.com/aurora13/terms-ai-eligibility-checker).
+<!-- /aurora:vente -->
+
 ## Files
 
 All files of this repository are public: mcp_kit.py (the server), test_mcp_kit.py (the tests), GUIDE.md (step-by-step guide and security checklist), README.md, VENTE.md, CONDITIONS.md, PUBLIER.md and RESERVE.txt.
