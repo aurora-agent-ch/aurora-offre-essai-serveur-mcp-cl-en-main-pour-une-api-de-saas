@@ -12,9 +12,7 @@ After payment, the confirmation page shows the code that opens `buyer-files.html
 
 ## Files
 
-All files of this repository are public: mcp_kit.py (the server), test_mcp_kit.py (the tests), GUIDE.md (step-by-step guide and security checklist), README.md, VENTE.md, CONDITIONS.md, PUBLIER.md and RESERVE.txt.
-
-No sale is open. No price and no payment link are announced in these files.
+Files of this product (`GUIDE.md`, `mcp_kit.py` come with your purchase, everything else is public): mcp_kit.py (the server), test_mcp_kit.py (the tests), GUIDE.md (step-by-step guide and security checklist), README.md, VENTE.md and CONDITIONS.md.
 
 ## Install
 
