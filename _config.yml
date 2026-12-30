@@ -1,0 +1,5 @@
+title: "OpenAPI to MCP starter (Python)"
+description: "This kit reads one public OpenAPI 3 JSON document, given as an https address, and serves each of its operations as an MCP tool over stdio (JSON-RPC 2.0, protocol version 2024-11-05). It uses only the Python standard library. There is no API key in the code: pass one with --token."
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
